@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carparkingmultiplayer.co.za/sitemap.xml
